@@ -1,0 +1,5 @@
+{
+  "python.defaultInterpreterPath": "e:/weather_prediction/venv/Scripts/python.exe",
+  "jupyter.jupyterCommandLineArguments": ["--NotebookApp.allow_origin=*"],
+  "python.terminal.activateEnvironment": true
+}
